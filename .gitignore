@@ -1,0 +1,18 @@
+/other
+/models
+/data
+/doccano/*
+venv
+*.bin
+
+# unnecesary HF model files
+optimizer.pt
+scheduler.pt
+rng_state.pth
+trainer_state.json
+L2/data
+
+*.pkl
+*.faiss
+.env
+*.index
